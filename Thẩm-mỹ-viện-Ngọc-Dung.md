@@ -1,0 +1,4 @@
+Sản phẩm
+Tổng hợp tiếng nói (Text to speech - TTS) và Học sâu (Deep Learning) là công nghệ chính được đội ngũ FPT.AI sử dụng để xây dựng dịch vụ TTS cung cấp tính năng đọc văn bản Tiếng Việt tự động với ngữ điệu tự nhiên như người thật. Với các lựa chọn phong phú về giọng đọc (nam, nữ), ngữ âm (Bắc, Trung, Nam), bạn có thể tìm được giọng phù hợp nhất cho bài toán kinh doanh của mình.
+
+Dịch vụ TTS được truy cập dưới dạng API thông qua cổng OpenFPT giúp doanh nghiệp có thể dễ dàng tích hợp với bất kỳ hệ thống nào để xây dựng tổng đài chăm sóc khách hàng tự động, ứng dụng đọc tin tức, tương tác hội thoại với robots, và nhiều ứng dụng khác.
